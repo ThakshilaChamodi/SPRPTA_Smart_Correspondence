@@ -1,0 +1,55 @@
+/* ==========================================================================
+   SPRPTA — shared scrollbar styling
+   Loaded on every page. Gives the side scrollbar a slim, rounded, blue
+   gradient thumb that matches the app palette.
+   ========================================================================== */
+
+:root {
+  --sb-track: #e9f1f9;
+  --sb-thumb-top: #75c4ed;
+  --sb-thumb-mid: #2776b2;
+  --sb-thumb-bottom: #153b65;
+}
+
+/* Firefox (and any browser without ::-webkit-scrollbar support).
+   Chrome 121+ ignores ::-webkit-scrollbar when scrollbar-color is set,
+   so this block is guarded to keep the gradient thumb in Chromium/Safari. */
+@supports not selector(::-webkit-scrollbar) {
+  html,
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--sb-thumb-mid) var(--sb-track);
+  }
+}
+
+/* Chromium / Safari / Edge */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--sb-thumb-top), var(--sb-thumb-mid) 55%, var(--sb-thumb-bottom));
+  border-radius: 999px;
+  /* The border matches the track colour so the thumb looks inset and slim */
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  min-height: 48px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .38);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #8fd3f5, #2f86c6 55%, #194c80);
+}
+
+::-webkit-scrollbar-thumb:active {
+  background: linear-gradient(180deg, #5fb6e3, #1f69a3 55%, #102746);
+}
+
+::-webkit-scrollbar-corner {
+  background: var(--sb-track);
+}

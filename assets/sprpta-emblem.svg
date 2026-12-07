@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="SPRPTA">
+  <defs>
+    <linearGradient id="badge" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#75c4ed"/>
+      <stop offset="0.58" stop-color="#2776b2"/>
+      <stop offset="1" stop-color="#194c80"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#badge)"/>
+  <path d="M15 44V20h9v24H15zm12 0V27h9v17h-9zm12 0V32h9v12h-9z" fill="#fff" opacity=".95"/>
+  <path d="M16 20c8-5 18-7 32-3" fill="none" stroke="#d8effb" stroke-width="3" stroke-linecap="round"/>
+</svg>
