@@ -26,3 +26,4 @@ if ($_SERVER['REQUEST_METHOD']==='POST') {
  <footer class="login-page-footer"><span>© <?=date('Y')?> SPRPTA</span><span><?=bi('සියලු හිමිකම් ඇවිරිණි','All rights reserved')?></span></footer>
  <script src="assets/app.js"></script>
  </body></html>
+ //login page
