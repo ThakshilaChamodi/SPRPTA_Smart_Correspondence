@@ -1,1 +1,0 @@
-<?php require_once 'config.php'; require_once 'functions.php'; header('Location: '.(!user()?'login.php':(user()['role']==='customer'?'customer_dashboard.php':'dashboard.php'))); exit; ?>
