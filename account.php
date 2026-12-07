@@ -3,7 +3,7 @@ require_once 'config.php';
 require_once 'functions.php';
 require_login();
 verify_csrf();
-
+//accont php page 
 $page_title='Account settings';
 $error='';
 $message='';
